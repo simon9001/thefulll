@@ -20,7 +20,8 @@ const Home = () => {
         return {
             name: getVal('name', 'Harison Kibuu Muchiri'),
             subtitle: getVal('subtitle', '1958 — 2025'),
-            heroImage: getVal('hero_image', '')
+            heroImage: getVal('hero_image', ''),
+            quote: getVal('quote', '')
         };
     }, [memorialInfo]);
 
@@ -39,6 +40,7 @@ const Home = () => {
                     name={info.name}
                     subtitle={info.subtitle}
                     imageUrl={heroImageUrl}
+                    quote={info.quote}
                 />
             </div>
 
